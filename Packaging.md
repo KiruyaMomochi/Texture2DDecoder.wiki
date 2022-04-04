@@ -81,7 +81,9 @@ Example: [OpenCvSharp](https://github.com/shimat/opencvsharp/tree/master/nuget).
 
 All these packages have many common properties like `Authors` or `RepositoryUrl`. Therefore, we merge them from [Directory.Build.props/targets](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build).
 
-We also simplify project name so `Android.csproj` will make a `Kyaru.Texture2DDecoder.Android` package, where `Android.csproj`, `Android.targets` and any files under `Android/` will be included in package under `build/`.
+We also simplify project name so `Android.csproj` will make a `Kyaru.Texture2DDecoder.Android` package. where `Android.csproj`, `Android.targets` and any files under `Android/` will be included in package under `build/`.
+
+> It's possible because of [MSBuild well-known item metadata](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild-well-known-item-metadata).
 
 ### Choose between adding properties to a .props or .targets file
 

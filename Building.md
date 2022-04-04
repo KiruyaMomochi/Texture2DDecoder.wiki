@@ -151,6 +151,8 @@ cmake Textures2DDecoderNative \
   -DCMAKE_ANDROID_NDK=/path/to/android-ndk
 ```
 
+>  Before CMake 3.21, CMake's own workflow is not supported by Android and is often broken with new NDK releases. Starting from CMake 3.21, the implementations are merged. CMake's built-in support has similar behavior to the NDK toolchain file, though variable names differ. Starting from Android NDK r23, the toolchain file will delegate to CMake's built-in support when using CMake 3.21 or later. See [Issue 463](https://github.com/android/ndk/issues/463) for more information. 
+
 ### NDK
 
 Reference: <https://developer.android.com/ndk/guides/cmake>
