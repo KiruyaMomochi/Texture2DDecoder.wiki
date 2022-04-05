@@ -24,6 +24,8 @@ Native dll's are platform-specific, we identify their target platform by **runti
 - `runtimes/<RID>` is called *architecture-specific folders*. See [Support multiple .NET versions](https://docs.microsoft.com/en-us/nuget/create-packages/supporting-multiple-target-frameworks#architecture-specific-folders) and [Nuget/Hone#8623](https://github.com/NuGet/Home/issues/8623) 
 - If you try to mix the native NuGet's architecture with a lib folder containing some managed libraries, [**it wll not work**](https://stackoverflow.com/a/40652794/5509659).
 
+> When it works, you can find path of library in [`<AssemblyName>.deps.json`](https://natemcmaster.com/blog/2017/12/21/netcore-primitives/).
+
 ### Xamarin
 
 Use the same method as above.
