@@ -262,6 +262,11 @@ It takes as input all your targeted architectures archives. To archived a librar
 We must build **static** library targeting wasm. We can best to build using .NET built-in Emscripten.
 <https://github.com/dotnet/runtime/issues/61600#issuecomment-969130532> may be helpful. `emsdk` version to use can be found at <https://github.com/dotnet/runtime/blob/main/src/mono/wasm/emscripten-version.txt>
 
+The basic steps for building WASM library are
+
+1. Set up emsdk according to https://github.com/emscripten-core/emsdk
+2. Replace the cmake configure command with `ecmake cmake`, for example: `ecmake cmake . -Bbuild`
+
 Example: [OpenCvSharp](https://github.com/shimat/opencvsharp/tree/master/nuget).
 
 ## Common Build Options
