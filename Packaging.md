@@ -84,3 +84,5 @@ Include items in .props files (conditioned on a property). All properties are co
 - [Writing cross platform P/Invoke code - Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/standard/native-interop/cross-platform)
 
 - [DllImport クロスプラットフォーム nuget パッケージ作成方法(unitypackage もあるよ！)](https://qiita.com/TNaruto/items/ac36d87fed07e80ee8be) has a good explanation, but content related to Xamarin is outdated.
+
+- https://github.com/dotnet/runtime/issues/11404
