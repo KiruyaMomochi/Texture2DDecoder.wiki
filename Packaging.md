@@ -86,3 +86,7 @@ Include items in .props files (conditioned on a property). All properties are co
 - [DllImport クロスプラットフォーム nuget パッケージ作成方法(unitypackage もあるよ！)](https://qiita.com/TNaruto/items/ac36d87fed07e80ee8be) has a good explanation, but content related to Xamarin is outdated.
 
 - https://github.com/dotnet/runtime/issues/11404
+
+- https://github.com/dotnet/runtime/discussions/65420
+
+- https://github.com/dotnet/sdk/issues/16381
