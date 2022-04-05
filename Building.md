@@ -257,6 +257,13 @@ xcodebuild -create-xcframework \
 
 It takes as input all your targeted architectures archives. To archived a library instead of a framework, simply change `-framework` with `-library`.
 
+## WebAssembly
+
+We must build **static** library targeting wasm. We can best to build using .NET built-in Emscripten.
+<https://github.com/dotnet/runtime/issues/61600#issuecomment-969130532> may be helpful. `emsdk` version to use can be found at <https://github.com/dotnet/runtime/blob/main/src/mono/wasm/emscripten-version.txt>
+
+Example: [OpenCvSharp](https://github.com/shimat/opencvsharp/tree/master/nuget).
+
 ## Common Build Options
 
 ### Shared/Static library
