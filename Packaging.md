@@ -58,6 +58,13 @@ XMLs below are kept for reference.
 
 ### WebAssembly
 
+Generally, any portable native code can be used as a native dependency with Blazor WebAssembly. You can add native dependencies to C/C++ code or code previously compiled using Emscripten:
+
+- Object files (`.o`)
+- Archive files (`.a`)
+- Bitcode (`.bc`)
+- Standalone WebAssembly modules (`.wasm`)
+
 Use same method to bundle it, but WebAssembly-specific dependencies aren't referenced automatically and must be referenced manually as `NativeFileReferences` item. See [Package native dependencies in a NuGet package](https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies?view=aspnetcore-6.0#package-native-dependencies-in-a-nuget-package).
 
 .NET runtime will not try to prepending `lib`, so our library name should be **excatly same** as name used in `DllImport`. In other words, only following two usage works:
